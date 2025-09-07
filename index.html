@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping-Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <!-- Nav -->
+        <div class="nav container">
+            <a href="#" class="logo">E-commerce</a>
+        <!-- cart Icon -->
+        <div class="cart-icon" id="cart-icon">
+            <i class="ri-shopping-cart-2-line"></i>
+            <span id="cart-count">0</span>
+        </div>
+        </div>
+    </header>
+    <!-- Products -->
+    <div class="products container">
+        <div class="product-card">
+            <img src="images/product-1.jpg" alt="" class="product-img">
+            <h2 class="product-name">Body Lotion For Women - 400ml - Pack Of 2</h2>
+            <div class="product-info">
+                <div class="price-data">
+                    <h2 class="product-price">#8200</h2>
+                    <p>Details</p>
+                </div>
+                <div class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">
+                    <i class="ri-add-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/product-2.jpg" alt="" class="product-img">
+            <h2 class="product-name">Baileys Original Irish Cream 700ml.</h2>
+            <div class="product-info">
+                <div class="price-data">
+                    <h2 class="product-price">#18200</h2>
+                    <p>Details</p>
+                </div>
+                <div class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">
+                    <i class="ri-add-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/product-3.jpg" alt="" class="product-img">
+            <h2 class="product-name">PS4 Controller Wireless Game Pad</h2>
+            <div class="product-info">
+                <div class="price-data">
+                    <h2 class="product-price">#13700</h2>
+                    <p>Details</p>
+                </div>
+                <div class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">
+                    <i class="ri-add-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/product-4.jpg" alt="" class="product-img">
+            <h2 class="product-name">Boscon Auto Ignition Table Top Gas Cooker-2</h2>
+            <div class="product-info">
+                <div class="price-data">
+                    <h2 class="product-price">#15600</h2>
+                    <p>Details</p>
+                </div>
+                <div class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">
+                    <i class="ri-add-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/product-5.jpg" alt="" class="product-img">
+            <h2 class="product-name">GALUIN Trendy Versatile Shoes Men's</h2>
+            <div class="product-info">
+                <div class="price-data">
+                    <h2 class="product-price">#13090</h2>
+                    <p>Details</p>
+                </div>
+                <div class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">
+                    <i class="ri-add-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/product-6.jpg" alt="" class="product-img">
+            <h2 class="product-name">Johnnie Walker Red Label 70cl.</h2>
+            <div class="product-info">
+                <div class="price-data">
+                    <h2 class="product-price">#19600</h2>
+                    <p>Details</p>
+                </div>
+                <div class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">
+                    <i class="ri-add-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/product-7.jpg" alt="" class="product-img">
+            <h2 class="product-name">Infinix Smart 10 Plus</h2>
+            <div class="product-info">
+                <div class="price-data">
+                    <h2 class="product-price">#122100</h2>
+                    <p>Details</p>
+                </div>
+                <div class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">
+                    <i class="ri-add-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/product-8.jpg" alt="" class="product-img">
+            <h2 class="product-name">Binatone 5000 VA Digital Voltage Stablizer</h2>
+            <div class="product-info">
+                <div class="price-data">
+                    <h2 class="product-price">#164300</h2>
+                    <p>Details</p>
+                </div>
+                <div class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">
+                    <i class="ri-add-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/product-9.jpg" alt="" class="product-img">
+            <h2 class="product-name">Sony PlayStation 4 Pro 1TB Console </h2>
+            <div class="product-info">
+                <div class="price-data">
+                    <h2 class="product-price">#321000</h2>
+                    <p>Details</p>
+                </div>
+                <div class="add-to-cart" onclick="addToCart(this.parentElement.parentElement)">
+                    <i class="ri-add-line"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Cart Model -->
+    <div class="cart-model" id="cart-model">
+        <div class="cart-head">
+            <h2>Your Cart</h2>
+            <button class="close-btn">X</button>
+        </div>
+        <ul class="cart-items" id="cart-items">
+            <!-- cart added items will apper inside this -->
+            
+        </ul>
+        <div class="cart-total">Total: #<span id="total-price">0</span></div>
+        <div class="checkout-btn">Checkout</div>
+    </div>
+    
+    <script src="./index.js"></script>
+</body>
+</html>
